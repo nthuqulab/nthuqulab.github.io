@@ -62,3 +62,10 @@
 - **Advisor 指導教授:** Lin, Han-Hsuan | 林瀚仚
 - **Year 年份:** 2026
 - **Link 連結:** https://etd.lib.nthu.edu.tw/detail/c84254dd20dd123b05eca87e69eca922/
+
+### Small-Bias Quantum Approximate Counting via the Multiplicative Adversary Method | 	以乘法對手方法研究小偏差量子近似計數
+
+- **Author 作者:** Lin, Yi-Chen | 林奕辰
+- **Advisor 指導教授:** Lin, Han-Hsuan | 林瀚仚
+- **Year 年份:** 2026
+- **Link 連結:** https://etd.lib.nthu.edu.tw/detail/03b64c05967fedaaa6e6c554d9087eb8/
